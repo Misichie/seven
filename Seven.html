@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Seven</title>
+<style>
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #0a0015, #000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+img {
+    max-width: 80%;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+img.active {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px rgba(255, 0, 200, 0.7);
+}
+</style>
+</head>
+<body>
+
+<img src="image.png" id="img">
+
+<audio id="music" src="music.mp3"></audio>
+
+<script>
+const img = document.getElementById("img");
+const music = document.getElementById("music");
+
+img.addEventListener("click", () => {
+    img.classList.add("active");
+    music.play();
+});
+</script>
+
+</body>
+</html>
